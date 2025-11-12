@@ -1,0 +1,136 @@
+body{
+    width: 100%; 
+    max-width: 1400px; /* Para que esto sea el 100% */
+    margin: 0 auto;
+    font-size: 16px; /* Base para rem */
+}
+
+header {
+    background-color: #030808;
+    color: white;
+    text-align: center;
+    padding: 1.428571428571429%; /*20px/1400px*/
+}
+
+.titulo h1 {
+    padding: 0.7352941176470588%; /*10px/1360px*/
+    font-size: 5rem; /* 80px / 16px = 5rem */
+    font-family: Impact, fantasy;
+    letter-spacing: 10px;
+}
+
+.barra {
+    margin-top: 15px;
+    color: white;
+}
+
+.barra a {
+    display: inline-block;
+    padding: 10px 1.102941176470588%; /*15px/1360px*/
+    margin: 2.205882352941176%; /*30px/1360px*/
+    color: white;
+    text-decoration: none;
+    background-color: #4c86b6;
+    border-radius: 30px;
+    font-family: "Consolas", monospace;
+    font-size: 1.25rem; /* 20px / 16px = 1.25rem */
+}
+
+.barra a:hover {
+    background-color: #000000;
+    transition-duration: 1s;
+}
+
+#izquierda{
+    width: 35.71428571428571%; /*500px/1400px*/
+    height: 90vh; /* 900px ≈ 90vh (asumiendo viewport de 900px height) */
+    position: relative;
+    text-align: center;
+    float: left;
+    background-color: #569aa4;
+}
+
+img{
+    width: 80%; /*400px / 500px*/
+    height: auto;
+    max-height: 40vh;
+    margin-top: 5px;
+}
+
+#texto1{
+    font-size: 1.875rem; /* 30px / 16px = 1.875rem */
+    margin-top: 3vh; /* 30px ≈ 3vh */
+}
+
+#enlace{
+    margin: 2%; /*10px/500px*/
+    padding: 8px 3%; /*15px/500px*/
+    background-color: #4c86b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+#derecha{
+    float: right;
+    text-align: center;
+    width: 64.28571428571429%; /*900px/1400px*/
+    height: 90vh; /* 900px ≈ 90vh */
+    background-color: #71aeb8;
+}
+
+#t1{
+    padding: 0.1%;
+    font-size: 3.125rem; /* 50px / 16px = 3.125rem */
+    font-family: Impact, fantasy;
+    letter-spacing: 10px;
+}
+
+#texto2{
+    font-size: 2.1875rem; /* 35px / 16px = 2.1875rem */
+}
+
+#formulario{
+    border-radius: 15px;
+    background-color: aquamarine;
+    width: 55.55555555555556%; /*500px/900px*/
+    margin-left: 22.22222222%; /*200px/900px*/
+    padding-top: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.5625rem; /* 25px / 16px = 1.5625rem */
+}
+
+input{
+    width: 80%; /*400px/500px*/
+    padding: 2%; /*10px/500px*/
+    margin-bottom: 5px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem; /* 16px / 16px = 1rem */
+    color: blue;
+}
+
+select{
+    width: 80%; /*400px/500px*/
+    padding: 2%; /*10px/500px*/
+    margin-bottom: 5px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem; /* 16px / 16px = 1rem */
+}
+
+button{
+    width: 20%; /*100px/500px*/
+    border-radius: 100px;
+    font-size: 1.25rem; /* 20px / 16px = 1.25rem */
+    margin-bottom: 10px;
+}
+
+button:hover{
+    background-color: #0400f2;
+    transition-duration: 1s;
+}
